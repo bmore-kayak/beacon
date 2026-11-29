@@ -4,7 +4,7 @@
     "status": "\ud83d\udfe0",
     "label": "Use caution"
   },
-  "updated": "2026-11-29T18:05:43-05:00",
+  "updated": "2026-11-29T18:35:40-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -15,7 +15,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-11-29T18:05:41.475444-05:00"
+        "updated": "2026-11-29T18:35:35.888493-05:00"
       }
     },
     "storms": {
@@ -33,26 +33,26 @@
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udfe0",
-      "detail": "10 kt, gusts 15",
-      "speed_kt": 10,
-      "gust_kt": 15,
-      "direction_deg": 142.0,
+      "detail": "13 kt, gusts 17",
+      "speed_kt": 13,
+      "gust_kt": 17,
+      "direction_deg": 149.3,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-29T18:05:41.475498-05:00"
+        "updated": "2026-11-29T18:35:35.888546-05:00"
       }
     },
     "waves": {
       "icon": "\ud83c\udf0a",
       "label": "Waves",
       "status": "\ud83d\udfe2",
-      "detail": "0.5 ft",
-      "height_ft": 0.5,
+      "detail": "0.4 ft",
+      "height_ft": 0.4,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-29T18:05:41.475512-05:00"
+        "updated": "2026-11-29T18:35:35.888560-05:00"
       }
     },
     "air_temp": {
@@ -63,7 +63,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-29T18:05:41.475528-05:00"
+        "updated": "2026-11-29T18:35:35.888575-05:00"
       }
     },
     "water_temp": {
@@ -74,7 +74,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-29T18:05:41.475533-05:00"
+        "updated": "2026-11-29T18:35:35.888580-05:00"
       }
     },
     "bacteria": {
