@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-11-30T15:04:34-05:00",
+  "updated": "2026-11-30T15:33:44-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -28,7 +28,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-11-30T15:04:27.806921-05:00"
+        "updated": "2026-11-30T15:33:40.382736-05:00"
       }
     },
     "storms": {
@@ -46,37 +46,37 @@
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udd34",
-      "detail": "23 kt, gusts 27",
-      "speed_kt": 23,
-      "gust_kt": 27,
-      "direction_deg": 301.5,
+      "detail": "28 kt, gusts 35",
+      "speed_kt": 28,
+      "gust_kt": 35,
+      "direction_deg": 317.8,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-30T15:04:27.807001-05:00"
+        "updated": "2026-11-30T15:33:40.382834-05:00"
       }
     },
     "waves": {
       "icon": "\ud83c\udf0a",
       "label": "Waves",
       "status": "\ud83d\udfe1",
-      "detail": "1.4 ft",
-      "height_ft": 1.4,
+      "detail": "1.2 ft",
+      "height_ft": 1.2,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-30T15:04:27.807023-05:00"
+        "updated": "2026-11-30T15:33:40.382848-05:00"
       }
     },
     "air_temp": {
       "icon": "\ud83c\udf21",
       "label": "Air Temp",
       "status": "\ud83d\udfe2",
-      "detail": "56\u00b0F",
+      "detail": "55\u00b0F",
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-30T15:04:27.807041-05:00"
+        "updated": "2026-11-30T15:33:40.382860-05:00"
       }
     },
     "water_temp": {
@@ -87,7 +87,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-30T15:04:27.807046-05:00"
+        "updated": "2026-11-30T15:33:40.382864-05:00"
       }
     },
     "bacteria": {
