@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-11-30T07:36:06-05:00",
+  "updated": "2026-11-30T08:05:52-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -22,7 +22,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-11-30T07:36:04.336307-05:00"
+        "updated": "2026-11-30T08:05:49.124164-05:00"
       }
     },
     "storms": {
@@ -33,21 +33,21 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-11-30T07:00:00-05:00"
+        "updated": "2026-11-30T08:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udd34",
-      "detail": "15 kt, gusts 19",
+      "detail": "15 kt, gusts 20",
       "speed_kt": 15,
-      "gust_kt": 19,
-      "direction_deg": 234.9,
+      "gust_kt": 20,
+      "direction_deg": 238.4,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-30T07:36:04.336382-05:00"
+        "updated": "2026-11-30T08:05:49.124248-05:00"
       }
     },
     "waves": {
@@ -59,7 +59,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-30T07:36:04.336397-05:00"
+        "updated": "2026-11-30T08:05:49.124262-05:00"
       }
     },
     "air_temp": {
@@ -70,7 +70,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-30T07:36:04.336413-05:00"
+        "updated": "2026-11-30T08:05:49.124279-05:00"
       }
     },
     "water_temp": {
@@ -81,7 +81,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-30T07:36:04.336419-05:00"
+        "updated": "2026-11-30T08:05:49.124287-05:00"
       }
     },
     "bacteria": {
@@ -754,5 +754,5 @@
     }
   },
   "club_notes": [],
-  "note": "Small Craft Advisory from 8 AM to 1 AM.\nStrong winds."
+  "note": "Small Craft Advisory until 1 AM.\nStrong winds."
 }
