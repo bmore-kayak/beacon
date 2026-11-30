@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-11-30T07:04:42-05:00",
+  "updated": "2026-11-30T07:36:06-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -22,7 +22,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-11-30T07:04:40.389179-05:00"
+        "updated": "2026-11-30T07:36:04.336307-05:00"
       }
     },
     "storms": {
@@ -39,15 +39,15 @@
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udfe0",
-      "detail": "14 kt, gusts 17",
-      "speed_kt": 14,
-      "gust_kt": 17,
-      "direction_deg": 232.5,
+      "status": "\ud83d\udd34",
+      "detail": "15 kt, gusts 19",
+      "speed_kt": 15,
+      "gust_kt": 19,
+      "direction_deg": 234.9,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-30T07:04:40.389239-05:00"
+        "updated": "2026-11-30T07:36:04.336382-05:00"
       }
     },
     "waves": {
@@ -59,7 +59,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-30T07:04:40.389253-05:00"
+        "updated": "2026-11-30T07:36:04.336397-05:00"
       }
     },
     "air_temp": {
@@ -70,7 +70,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-30T07:04:40.389266-05:00"
+        "updated": "2026-11-30T07:36:04.336413-05:00"
       }
     },
     "water_temp": {
@@ -81,7 +81,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-11-30T07:04:40.389271-05:00"
+        "updated": "2026-11-30T07:36:04.336419-05:00"
       }
     },
     "bacteria": {
@@ -754,5 +754,5 @@
     }
   },
   "club_notes": [],
-  "note": "Small Craft Advisory from 8 AM to 1 AM.\nElevated winds."
+  "note": "Small Craft Advisory from 8 AM to 1 AM.\nStrong winds."
 }
