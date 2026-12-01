@@ -4,7 +4,7 @@
     "status": "\ud83d\udfe2",
     "label": "Looks good"
   },
-  "updated": "2026-12-01T15:05:58-05:00",
+  "updated": "2026-12-01T15:34:36-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -15,7 +15,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-01T15:05:57.071404-05:00"
+        "updated": "2026-12-01T15:34:31.125948-05:00"
       }
     },
     "storms": {
@@ -40,7 +40,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-01T15:05:57.071450-05:00"
+        "updated": "2026-12-01T15:34:31.125999-05:00"
       }
     },
     "waves": {
@@ -52,7 +52,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-01T15:05:57.071465-05:00"
+        "updated": "2026-12-01T15:34:31.126013-05:00"
       }
     },
     "air_temp": {
@@ -63,7 +63,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-01T15:05:57.071480-05:00"
+        "updated": "2026-12-01T15:34:31.126028-05:00"
       }
     },
     "water_temp": {
@@ -74,7 +74,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-01T15:05:57.071486-05:00"
+        "updated": "2026-12-01T15:34:31.126033-05:00"
       }
     },
     "bacteria": {
