@@ -4,7 +4,7 @@
     "status": "\ud83d\udfe2",
     "label": "Looks good"
   },
-  "updated": "2026-12-04T01:34:57-05:00",
+  "updated": "2026-12-04T02:06:14-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -15,7 +15,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-04T01:34:54.772364-05:00"
+        "updated": "2026-12-04T02:06:08.624693-05:00"
       }
     },
     "storms": {
@@ -26,21 +26,21 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-04T01:00:00-05:00"
+        "updated": "2026-12-04T02:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udfe2",
-      "detail": "2 kt, gusts 2",
-      "speed_kt": 2,
+      "detail": "1 kt, gusts 2",
+      "speed_kt": 1,
       "gust_kt": 2,
-      "direction_deg": 152.5,
+      "direction_deg": 287.3,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-04T01:34:54.772409-05:00"
+        "updated": "2026-12-04T02:06:08.624758-05:00"
       }
     },
     "waves": {
@@ -52,7 +52,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-04T01:34:54.772424-05:00"
+        "updated": "2026-12-04T02:06:08.624773-05:00"
       }
     },
     "air_temp": {
@@ -63,7 +63,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-04T01:34:54.772439-05:00"
+        "updated": "2026-12-04T02:06:08.624787-05:00"
       }
     },
     "water_temp": {
@@ -74,7 +74,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-04T01:34:54.772444-05:00"
+        "updated": "2026-12-04T02:06:08.624792-05:00"
       }
     },
     "bacteria": {
