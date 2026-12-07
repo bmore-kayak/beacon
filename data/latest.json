@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-07T06:04:56-05:00",
+  "updated": "2026-12-07T06:36:28-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -40,7 +40,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-07T06:04:50.194181-05:00"
+        "updated": "2026-12-07T06:36:23.931811-05:00"
       }
     },
     "storms": {
@@ -58,26 +58,26 @@
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udd34",
-      "detail": "14 kt, gusts 22",
-      "speed_kt": 14,
-      "gust_kt": 22,
-      "direction_deg": 217.4,
+      "detail": "17 kt, gusts 23",
+      "speed_kt": 17,
+      "gust_kt": 23,
+      "direction_deg": 221.8,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-07T06:04:50.194272-05:00"
+        "updated": "2026-12-07T06:36:23.931928-05:00"
       }
     },
     "waves": {
       "icon": "\ud83c\udf0a",
       "label": "Waves",
       "status": "\ud83d\udfe2",
-      "detail": "0.4 ft",
-      "height_ft": 0.4,
+      "detail": "0.5 ft",
+      "height_ft": 0.5,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-07T06:04:50.194287-05:00"
+        "updated": "2026-12-07T06:36:23.931943-05:00"
       }
     },
     "air_temp": {
@@ -88,7 +88,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-07T06:04:50.194301-05:00"
+        "updated": "2026-12-07T06:36:23.931958-05:00"
       }
     },
     "water_temp": {
@@ -99,7 +99,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-07T06:04:50.194305-05:00"
+        "updated": "2026-12-07T06:36:23.931963-05:00"
       }
     },
     "bacteria": {
