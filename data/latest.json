@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-07T15:05:25-05:00",
+  "updated": "2026-12-07T15:36:37-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -34,7 +34,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-07T15:05:23.531068-05:00"
+        "updated": "2026-12-07T15:36:35.618118-05:00"
       }
     },
     "storms": {
@@ -52,26 +52,26 @@
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udd34",
-      "detail": "28 kt, gusts 34",
-      "speed_kt": 28,
-      "gust_kt": 34,
-      "direction_deg": 294.6,
+      "detail": "25 kt, gusts 31",
+      "speed_kt": 25,
+      "gust_kt": 31,
+      "direction_deg": 293.3,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-07T15:05:23.531153-05:00"
+        "updated": "2026-12-07T15:36:35.618198-05:00"
       }
     },
     "waves": {
       "icon": "\ud83c\udf0a",
       "label": "Waves",
-      "status": "\ud83d\udfe0",
-      "detail": "1.7 ft",
-      "height_ft": 1.7,
+      "status": "\ud83d\udd34",
+      "detail": "2.2 ft",
+      "height_ft": 2.2,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-07T15:05:23.531166-05:00"
+        "updated": "2026-12-07T15:36:35.618212-05:00"
       }
     },
     "air_temp": {
@@ -82,7 +82,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-07T15:05:23.531177-05:00"
+        "updated": "2026-12-07T15:36:35.618226-05:00"
       }
     },
     "water_temp": {
@@ -93,7 +93,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-07T15:05:23.531181-05:00"
+        "updated": "2026-12-07T15:36:35.618231-05:00"
       }
     },
     "bacteria": {
@@ -766,5 +766,5 @@
     }
   },
   "club_notes": [],
-  "note": "3 active alerts.\nStrong winds.\nChoppy water."
+  "note": "3 active alerts.\nStrong winds.\nRough harbor."
 }
