@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-07T01:06:44-05:00",
+  "updated": "2026-12-07T01:33:59-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -15,7 +15,7 @@
         {
           "event": "Small Craft Advisory",
           "status": "\ud83d\udd34",
-          "starts": "2026-12-06T20:52:00-05:00",
+          "starts": "2026-12-07T01:24:00-05:00",
           "ends": "2026-12-07T09:00:00-05:00"
         },
         {
@@ -40,7 +40,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-07T01:06:43.293665-05:00"
+        "updated": "2026-12-07T01:33:58.143237-05:00"
       }
     },
     "storms": {
@@ -57,15 +57,15 @@
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udfe2",
-      "detail": "7 kt, gusts 8",
-      "speed_kt": 7,
-      "gust_kt": 8,
-      "direction_deg": 112.0,
+      "status": "\ud83d\udfe1",
+      "detail": "9 kt, gusts 10",
+      "speed_kt": 9,
+      "gust_kt": 10,
+      "direction_deg": 105.5,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-07T01:06:43.293811-05:00"
+        "updated": "2026-12-07T01:33:58.143326-05:00"
       }
     },
     "waves": {
@@ -77,7 +77,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-07T01:06:43.293857-05:00"
+        "updated": "2026-12-07T01:33:58.143339-05:00"
       }
     },
     "air_temp": {
@@ -88,7 +88,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-07T01:06:43.293888-05:00"
+        "updated": "2026-12-07T01:33:58.143352-05:00"
       }
     },
     "water_temp": {
@@ -99,7 +99,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-07T01:06:43.293895-05:00"
+        "updated": "2026-12-07T01:33:58.143356-05:00"
       }
     },
     "bacteria": {
