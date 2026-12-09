@@ -4,7 +4,7 @@
     "status": "\ud83d\udfe1",
     "label": "Heads up"
   },
-  "updated": "2026-12-08T20:36:35-05:00",
+  "updated": "2026-12-08T21:06:42-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -15,7 +15,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-08T20:36:34.133835-05:00"
+        "updated": "2026-12-08T21:06:41.084895-05:00"
       }
     },
     "storms": {
@@ -26,7 +26,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-08T20:00:00-05:00"
+        "updated": "2026-12-08T21:00:00-05:00"
       }
     },
     "wind": {
@@ -36,11 +36,11 @@
       "detail": "8 kt, gusts 10",
       "speed_kt": 8,
       "gust_kt": 10,
-      "direction_deg": 197.2,
+      "direction_deg": 180.5,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-08T20:36:34.133879-05:00"
+        "updated": "2026-12-08T21:06:41.084946-05:00"
       }
     },
     "waves": {
@@ -52,18 +52,18 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-08T20:36:34.133893-05:00"
+        "updated": "2026-12-08T21:06:41.084962-05:00"
       }
     },
     "air_temp": {
       "icon": "\ud83c\udf21",
       "label": "Air Temp",
       "status": "\ud83d\udfe2",
-      "detail": "45\u00b0F",
+      "detail": "44\u00b0F",
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-08T20:36:34.133909-05:00"
+        "updated": "2026-12-08T21:06:41.084977-05:00"
       }
     },
     "water_temp": {
@@ -74,7 +74,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-08T20:36:34.133913-05:00"
+        "updated": "2026-12-08T21:06:41.084982-05:00"
       }
     },
     "bacteria": {
