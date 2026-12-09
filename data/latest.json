@@ -4,7 +4,7 @@
     "status": "\ud83d\udfe1",
     "label": "Heads up"
   },
-  "updated": "2026-12-09T11:35:00-05:00",
+  "updated": "2026-12-09T12:06:42-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -15,7 +15,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-09T11:34:58.094307-05:00"
+        "updated": "2026-12-09T12:06:40.989572-05:00"
       }
     },
     "storms": {
@@ -26,21 +26,21 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-09T11:00:00-05:00"
+        "updated": "2026-12-09T12:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udfe1",
-      "detail": "7 kt, gusts 10",
-      "speed_kt": 7,
-      "gust_kt": 10,
-      "direction_deg": 144.9,
+      "detail": "10 kt, gusts 12",
+      "speed_kt": 10,
+      "gust_kt": 12,
+      "direction_deg": 130.5,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-09T11:34:58.094362-05:00"
+        "updated": "2026-12-09T12:06:40.989617-05:00"
       }
     },
     "waves": {
@@ -52,7 +52,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-09T11:34:58.094378-05:00"
+        "updated": "2026-12-09T12:06:40.989633-05:00"
       }
     },
     "air_temp": {
@@ -63,7 +63,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-09T11:34:58.094395-05:00"
+        "updated": "2026-12-09T12:06:40.989649-05:00"
       }
     },
     "water_temp": {
@@ -74,7 +74,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-09T11:34:58.094400-05:00"
+        "updated": "2026-12-09T12:06:40.989655-05:00"
       }
     },
     "bacteria": {
