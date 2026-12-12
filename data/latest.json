@@ -4,18 +4,25 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-11T23:36:53-05:00",
+  "updated": "2026-12-12T00:07:56-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
       "label": "Alerts",
-      "status": "\ud83d\udfe2",
-      "detail": "None",
-      "items": [],
+      "status": "\ud83d\udd34",
+      "detail": "Small Craft Advisory",
+      "items": [
+        {
+          "event": "Small Craft Advisory",
+          "status": "\ud83d\udd34",
+          "starts": "2026-12-12T00:00:00-05:00",
+          "ends": "2026-12-12T07:00:00-05:00"
+        }
+      ],
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-11T23:36:51.089947-05:00"
+        "updated": "2026-12-12T00:07:54.936171-05:00"
       }
     },
     "storms": {
@@ -26,33 +33,33 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-11T23:00:00-05:00"
+        "updated": "2026-12-12T00:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udd34",
-      "detail": "17 kt, gusts 19",
-      "speed_kt": 17,
-      "gust_kt": 19,
-      "direction_deg": 288.0,
+      "detail": "18 kt, gusts 23",
+      "speed_kt": 18,
+      "gust_kt": 23,
+      "direction_deg": 283.7,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-11T23:36:51.090002-05:00"
+        "updated": "2026-12-12T00:07:54.936247-05:00"
       }
     },
     "waves": {
       "icon": "\ud83c\udf0a",
       "label": "Waves",
       "status": "\ud83d\udfe2",
-      "detail": "0.8 ft",
-      "height_ft": 0.8,
+      "detail": "0.6 ft",
+      "height_ft": 0.6,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-11T23:36:51.090016-05:00"
+        "updated": "2026-12-12T00:07:54.936263-05:00"
       }
     },
     "air_temp": {
@@ -63,7 +70,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-11T23:36:51.090058-05:00"
+        "updated": "2026-12-12T00:07:54.936280-05:00"
       }
     },
     "water_temp": {
@@ -74,7 +81,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-11T23:36:51.090069-05:00"
+        "updated": "2026-12-12T00:07:54.936286-05:00"
       }
     },
     "bacteria": {
@@ -747,5 +754,5 @@
     }
   },
   "club_notes": [],
-  "note": "Strong winds."
+  "note": "Small Craft Advisory until 7 AM.\nStrong winds."
 }
