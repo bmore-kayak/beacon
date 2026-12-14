@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-14T14:04:42-05:00",
+  "updated": "2026-12-14T14:37:12-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -22,7 +22,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-14T14:04:40.413776-05:00"
+        "updated": "2026-12-14T14:37:10.244303-05:00"
       }
     },
     "storms": {
@@ -39,15 +39,15 @@
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udfe1",
-      "detail": "10 kt, gusts 10",
-      "speed_kt": 10,
-      "gust_kt": 10,
-      "direction_deg": 120.5,
+      "status": "\ud83d\udfe0",
+      "detail": "13 kt, gusts 15",
+      "speed_kt": 13,
+      "gust_kt": 15,
+      "direction_deg": 115.0,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-14T14:04:40.413848-05:00"
+        "updated": "2026-12-14T14:37:10.244376-05:00"
       }
     },
     "waves": {
@@ -59,18 +59,18 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-14T14:04:40.413884-05:00"
+        "updated": "2026-12-14T14:37:10.244390-05:00"
       }
     },
     "air_temp": {
       "icon": "\ud83c\udf21",
       "label": "Air Temp",
       "status": "\ud83d\udfe2",
-      "detail": "53\u00b0F",
+      "detail": "52\u00b0F",
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-14T14:04:40.413900-05:00"
+        "updated": "2026-12-14T14:37:10.244404-05:00"
       }
     },
     "water_temp": {
@@ -81,7 +81,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-14T14:04:40.413905-05:00"
+        "updated": "2026-12-14T14:37:10.244410-05:00"
       }
     },
     "bacteria": {
@@ -754,5 +754,5 @@
     }
   },
   "club_notes": [],
-  "note": "Small Craft Advisory until 6 PM."
+  "note": "Small Craft Advisory until 6 PM.\nElevated winds."
 }
