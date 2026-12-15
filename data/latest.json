@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-14T22:05:26-05:00",
+  "updated": "2026-12-14T22:37:17-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -22,7 +22,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-14T22:05:21.601328-05:00"
+        "updated": "2026-12-14T22:37:15.631696-05:00"
       }
     },
     "storms": {
@@ -39,27 +39,27 @@
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udfe2",
-      "detail": "7 kt, gusts 9",
-      "speed_kt": 7,
-      "gust_kt": 9,
-      "direction_deg": 214.7,
+      "status": "\ud83d\udfe1",
+      "detail": "9 kt, gusts 12",
+      "speed_kt": 9,
+      "gust_kt": 12,
+      "direction_deg": 218.7,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-14T22:05:21.601400-05:00"
+        "updated": "2026-12-14T22:37:15.631757-05:00"
       }
     },
     "waves": {
       "icon": "\ud83c\udf0a",
       "label": "Waves",
       "status": "\ud83d\udfe2",
-      "detail": "0.4 ft",
-      "height_ft": 0.4,
+      "detail": "0.3 ft",
+      "height_ft": 0.3,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-14T22:05:21.601414-05:00"
+        "updated": "2026-12-14T22:37:15.631771-05:00"
       }
     },
     "air_temp": {
@@ -70,7 +70,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-14T22:05:21.601428-05:00"
+        "updated": "2026-12-14T22:37:15.631786-05:00"
       }
     },
     "water_temp": {
@@ -81,7 +81,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-14T22:05:21.601433-05:00"
+        "updated": "2026-12-14T22:37:15.631791-05:00"
       }
     },
     "bacteria": {
