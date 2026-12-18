@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-18T13:37:46-05:00",
+  "updated": "2026-12-18T14:04:51-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -22,7 +22,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-18T13:37:44.331621-05:00"
+        "updated": "2026-12-18T14:04:47.390930-05:00"
       }
     },
     "storms": {
@@ -33,33 +33,33 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-18T13:00:00-05:00"
+        "updated": "2026-12-18T14:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udd34",
-      "detail": "14 kt, gusts 19",
-      "speed_kt": 14,
-      "gust_kt": 19,
-      "direction_deg": 292.7,
+      "detail": "16 kt, gusts 20",
+      "speed_kt": 16,
+      "gust_kt": 20,
+      "direction_deg": 278.9,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-18T13:37:44.331684-05:00"
+        "updated": "2026-12-18T14:04:47.390994-05:00"
       }
     },
     "waves": {
       "icon": "\ud83c\udf0a",
       "label": "Waves",
       "status": "\ud83d\udfe2",
-      "detail": "0.2 ft",
-      "height_ft": 0.2,
+      "detail": "0.5 ft",
+      "height_ft": 0.5,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-18T13:37:44.331699-05:00"
+        "updated": "2026-12-18T14:04:47.391009-05:00"
       }
     },
     "air_temp": {
@@ -70,7 +70,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-18T13:37:44.331713-05:00"
+        "updated": "2026-12-18T14:04:47.391022-05:00"
       }
     },
     "water_temp": {
@@ -81,7 +81,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-18T13:37:44.331718-05:00"
+        "updated": "2026-12-18T14:04:47.391026-05:00"
       }
     },
     "bacteria": {
