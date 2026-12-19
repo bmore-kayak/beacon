@@ -1,10 +1,10 @@
 {
   "location": "Baltimore Harbor",
   "overall": {
-    "status": "\ud83d\udfe0",
-    "label": "Use caution"
+    "status": "\ud83d\udfe2",
+    "label": "Looks good"
   },
-  "updated": "2026-12-19T12:36:01-05:00",
+  "updated": "2026-12-19T13:05:36-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -15,7 +15,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-19T12:35:57.677526-05:00"
+        "updated": "2026-12-19T13:05:34.653633-05:00"
       }
     },
     "storms": {
@@ -26,44 +26,44 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-19T12:00:00-05:00"
+        "updated": "2026-12-19T13:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udfe0",
-      "detail": "12 kt, gusts 16",
-      "speed_kt": 12,
-      "gust_kt": 16,
-      "direction_deg": 344.2,
+      "status": "\ud83d\udfe2",
+      "detail": "6 kt, gusts 8",
+      "speed_kt": 6,
+      "gust_kt": 8,
+      "direction_deg": 317.5,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-19T12:35:57.677576-05:00"
+        "updated": "2026-12-19T13:05:34.653683-05:00"
       }
     },
     "waves": {
       "icon": "\ud83c\udf0a",
       "label": "Waves",
       "status": "\ud83d\udfe2",
-      "detail": "0.4 ft",
-      "height_ft": 0.4,
+      "detail": "0.3 ft",
+      "height_ft": 0.3,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-19T12:35:57.677591-05:00"
+        "updated": "2026-12-19T13:05:34.653698-05:00"
       }
     },
     "air_temp": {
       "icon": "\ud83c\udf21",
       "label": "Air Temp",
       "status": "\ud83d\udfe2",
-      "detail": "39\u00b0F",
+      "detail": "40\u00b0F",
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-19T12:35:57.677607-05:00"
+        "updated": "2026-12-19T13:05:34.653713-05:00"
       }
     },
     "water_temp": {
@@ -74,7 +74,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-19T12:35:57.677611-05:00"
+        "updated": "2026-12-19T13:05:34.653717-05:00"
       }
     },
     "bacteria": {
@@ -83,7 +83,7 @@
       "status": "\u26aa",
       "detail": "Outdated",
       "source": {
-        "provider": "Waterfront Partnership \u00b7 Baltimore Water Watch",
+        "provider": "Baltimore Water Watch",
         "updated": "2026-10-28T00:00:00-04:00"
       },
       "passing": 0,
@@ -129,14 +129,6 @@
           "status": "\u26aa",
           "stale": true,
           "bacteria": 10
-        },
-        {
-          "site": "Inner Harbor",
-          "region": "Inner Harbor",
-          "date": "2026-09-30T08:00:00-04:00",
-          "status": "\u26aa",
-          "stale": true,
-          "bacteria": 86
         },
         {
           "site": "Mr. Trash Wheel",
@@ -292,61 +284,6 @@
         }
       ],
       "observations": [
-        {
-          "source": "wp",
-          "site": "Fells Point",
-          "sample_date": "2026-09-30T08:00:00-04:00",
-          "status": "\u26aa",
-          "stale": true,
-          "bacteria": 10,
-          "latitude": null,
-          "longitude": null,
-          "rain_7day": null
-        },
-        {
-          "source": "wp",
-          "site": "Canton Waterfront Park",
-          "sample_date": "2026-09-30T08:00:00-04:00",
-          "status": "\u26aa",
-          "stale": true,
-          "bacteria": 10,
-          "latitude": null,
-          "longitude": null,
-          "rain_7day": null
-        },
-        {
-          "source": "wp",
-          "site": "Mr. Trash Wheel",
-          "sample_date": "2026-09-30T08:00:00-04:00",
-          "status": "\u26aa",
-          "stale": true,
-          "bacteria": 10,
-          "latitude": null,
-          "longitude": null,
-          "rain_7day": null
-        },
-        {
-          "source": "wp",
-          "site": "Downtown Sailing Center",
-          "sample_date": "2026-09-30T08:00:00-04:00",
-          "status": "\u26aa",
-          "stale": true,
-          "bacteria": 10,
-          "latitude": null,
-          "longitude": null,
-          "rain_7day": null
-        },
-        {
-          "source": "wp",
-          "site": "Inner Harbor",
-          "sample_date": "2026-09-30T08:00:00-04:00",
-          "status": "\u26aa",
-          "stale": true,
-          "bacteria": 86,
-          "latitude": null,
-          "longitude": null,
-          "rain_7day": null
-        },
         {
           "source": "bww",
           "site": "Jones Falls Outlet",
@@ -747,5 +684,5 @@
     }
   },
   "club_notes": [],
-  "note": "Elevated winds."
+  "note": ""
 }
