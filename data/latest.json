@@ -1,28 +1,21 @@
 {
   "location": "Baltimore Harbor",
   "overall": {
-    "status": "\ud83d\udd34",
-    "label": "Stay off water"
+    "status": "\ud83d\udfe2",
+    "label": "Looks good"
   },
-  "updated": "2026-12-21T16:36:30-05:00",
+  "updated": "2026-12-21T17:06:37-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
       "label": "Alerts",
-      "status": "\ud83d\udd34",
-      "detail": "Small Craft Advisory",
-      "items": [
-        {
-          "event": "Small Craft Advisory",
-          "status": "\ud83d\udd34",
-          "starts": "2026-12-21T09:34:00-05:00",
-          "ends": "2026-12-21T17:00:00-05:00"
-        }
-      ],
+      "status": "\ud83d\udfe2",
+      "detail": "None",
+      "items": [],
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-21T16:36:24.907896-05:00"
+        "updated": "2026-12-21T17:06:34.840328-05:00"
       }
     },
     "storms": {
@@ -33,21 +26,21 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-21T16:00:00-05:00"
+        "updated": "2026-12-21T17:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udfe2",
-      "detail": "4 kt, gusts 7",
-      "speed_kt": 4,
-      "gust_kt": 7,
-      "direction_deg": 301.0,
+      "detail": "2 kt, gusts 4",
+      "speed_kt": 2,
+      "gust_kt": 4,
+      "direction_deg": 290.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-21T16:36:25.163134-05:00"
+        "updated": "2026-12-21T17:06:35.145769-05:00"
       }
     },
     "waves": {
@@ -58,18 +51,18 @@
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-21T16:36:25.498566-05:00"
+        "updated": "2026-12-21T17:06:35.627697-05:00"
       }
     },
     "air_temp": {
       "icon": "\ud83c\udf21",
       "label": "Air Temp",
       "status": "\ud83d\udfe2",
-      "detail": "53\u00b0F",
+      "detail": "49\u00b0F",
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-21T16:00:00-05:00"
+        "updated": "2026-12-21T17:00:00-05:00"
       }
     },
     "water_temp": {
@@ -80,7 +73,7 @@
       "source": {
         "provider": "NOAA NDBC",
         "location": "BLTM2",
-        "updated": "2026-12-21T15:54:00-05:00"
+        "updated": "2026-12-21T16:00:00-05:00"
       }
     },
     "bacteria": {
@@ -753,5 +746,5 @@
     }
   },
   "club_notes": [],
-  "note": "Small Craft Advisory until 5 PM."
+  "note": ""
 }
