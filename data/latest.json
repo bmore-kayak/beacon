@@ -4,7 +4,7 @@
     "status": "\ud83d\udfe1",
     "label": "Heads up"
   },
-  "updated": "2026-12-23T02:06:46-05:00",
+  "updated": "2026-12-23T02:36:15-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -28,7 +28,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-23T02:06:44.245016-05:00"
+        "updated": "2026-12-23T02:36:10.699562-05:00"
       }
     },
     "storms": {
@@ -45,38 +45,38 @@
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udfe2",
-      "detail": "8 kt, gusts 9",
+      "status": "\ud83d\udfe1",
+      "detail": "8 kt, gusts 10",
       "speed_kt": 8,
-      "gust_kt": 9,
-      "direction_deg": 62.2,
+      "gust_kt": 10,
+      "direction_deg": 55.3,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-23T02:06:44.245094-05:00"
+        "updated": "2026-12-23T02:36:10.699677-05:00"
       }
     },
     "waves": {
       "icon": "\ud83c\udf0a",
       "label": "Waves",
       "status": "\ud83d\udfe2",
-      "detail": "0.2 ft",
-      "height_ft": 0.2,
+      "detail": "0.1 ft",
+      "height_ft": 0.1,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-23T02:06:44.245108-05:00"
+        "updated": "2026-12-23T02:36:10.699694-05:00"
       }
     },
     "air_temp": {
       "icon": "\ud83c\udf21",
       "label": "Air Temp",
       "status": "\ud83d\udfe2",
-      "detail": "41\u00b0F",
+      "detail": "42\u00b0F",
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-23T02:06:44.245121-05:00"
+        "updated": "2026-12-23T02:36:10.699710-05:00"
       }
     },
     "water_temp": {
@@ -87,7 +87,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-23T02:06:44.245125-05:00"
+        "updated": "2026-12-23T02:36:10.699715-05:00"
       }
     },
     "bacteria": {
