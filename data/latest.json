@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-24T05:39:34-05:00",
+  "updated": "2026-12-24T06:08:23-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -21,7 +21,7 @@
         {
           "event": "Coastal Flood Advisory",
           "status": "\ud83d\udfe0",
-          "starts": "2026-12-24T04:00:00-05:00",
+          "starts": "2026-12-24T05:53:00-05:00",
           "ends": "2026-12-24T09:00:00-05:00"
         },
         {
@@ -46,7 +46,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-24T05:39:31.929400-05:00"
+        "updated": "2026-12-24T06:08:20.937728-05:00"
       }
     },
     "storms": {
@@ -57,21 +57,21 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-24T05:00:00-05:00"
+        "updated": "2026-12-24T06:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udfe0",
-      "detail": "11 kt, gusts 14",
-      "speed_kt": 11,
-      "gust_kt": 14,
-      "direction_deg": 139.0,
+      "status": "\ud83d\udfe2",
+      "detail": "6 kt, gusts 9",
+      "speed_kt": 6,
+      "gust_kt": 9,
+      "direction_deg": 153.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-24T05:39:32.289628-05:00"
+        "updated": "2026-12-24T06:08:21.161149-05:00"
       }
     },
     "waves": {
@@ -82,7 +82,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-24T05:39:32.647621-05:00"
+        "updated": "2026-12-24T06:08:21.467533-05:00"
       }
     },
     "air_temp": {
@@ -93,7 +93,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-24T05:00:00-05:00"
+        "updated": "2026-12-24T06:00:00-05:00"
       }
     },
     "water_temp": {
@@ -104,7 +104,7 @@
       "source": {
         "provider": "NOAA NDBC",
         "location": "BLTM2",
-        "updated": "2026-12-24T04:54:00-05:00"
+        "updated": "2026-12-24T05:30:00-05:00"
       }
     },
     "bacteria": {
@@ -777,5 +777,5 @@
     }
   },
   "club_notes": [],
-  "note": "5 active alerts.\nElevated winds."
+  "note": "5 active alerts."
 }
