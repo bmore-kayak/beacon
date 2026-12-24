@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-23T22:35:09-05:00",
+  "updated": "2026-12-23T23:05:05-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -28,7 +28,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-23T22:35:06.110098-05:00"
+        "updated": "2026-12-23T23:04:59.935968-05:00"
       }
     },
     "storms": {
@@ -39,21 +39,21 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-23T22:00:00-05:00"
+        "updated": "2026-12-23T23:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udd34",
-      "detail": "16 kt, gusts 18",
-      "speed_kt": 16,
+      "detail": "15 kt, gusts 18",
+      "speed_kt": 15,
       "gust_kt": 18,
-      "direction_deg": 139.0,
+      "direction_deg": 148.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-23T22:35:06.429100-05:00"
+        "updated": "2026-12-23T23:05:00.236314-05:00"
       }
     },
     "waves": {
@@ -64,7 +64,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-23T22:35:06.853506-05:00"
+        "updated": "2026-12-23T23:05:00.627687-05:00"
       }
     },
     "air_temp": {
@@ -75,7 +75,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-23T22:00:00-05:00"
+        "updated": "2026-12-23T23:00:00-05:00"
       }
     },
     "water_temp": {
@@ -86,7 +86,7 @@
       "source": {
         "provider": "NOAA NDBC",
         "location": "BLTM2",
-        "updated": "2026-12-23T21:54:00-05:00"
+        "updated": "2026-12-23T22:00:00-05:00"
       }
     },
     "bacteria": {
