@@ -4,25 +4,19 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-24T08:08:38-05:00",
+  "updated": "2026-12-24T08:36:27-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
       "label": "Alerts",
       "status": "\ud83d\udd34",
-      "detail": "5 active alerts",
+      "detail": "4 active alerts",
       "items": [
         {
           "event": "Gale Warning",
           "status": "\ud83d\udd34",
           "starts": "2026-12-24T04:17:00-05:00",
           "ends": "2026-12-24T13:00:00-05:00"
-        },
-        {
-          "event": "Coastal Flood Advisory",
-          "status": "\ud83d\udfe0",
-          "starts": "2026-12-24T05:53:00-05:00",
-          "ends": "2026-12-24T09:00:00-05:00"
         },
         {
           "event": "Coastal Flood Watch",
@@ -46,7 +40,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-24T08:08:36.371305-05:00"
+        "updated": "2026-12-24T08:36:22.729703-05:00"
       }
     },
     "storms": {
@@ -64,14 +58,14 @@
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udfe2",
-      "detail": "3 kt, gusts 9",
-      "speed_kt": 3,
+      "detail": "4 kt, gusts 9",
+      "speed_kt": 4,
       "gust_kt": 9,
-      "direction_deg": 167.0,
+      "direction_deg": 183.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-24T08:08:36.694240-05:00"
+        "updated": "2026-12-24T08:36:22.777840-05:00"
       }
     },
     "waves": {
@@ -82,7 +76,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-24T08:08:36.949591-05:00"
+        "updated": "2026-12-24T08:36:23.222930-05:00"
       }
     },
     "air_temp": {
@@ -777,5 +771,5 @@
     }
   },
   "club_notes": [],
-  "note": "5 active alerts."
+  "note": "4 active alerts."
 }
