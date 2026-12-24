@@ -4,18 +4,18 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-24T04:06:24-05:00",
+  "updated": "2026-12-24T04:36:51-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
       "label": "Alerts",
       "status": "\ud83d\udd34",
-      "detail": "3 active alerts",
+      "detail": "5 active alerts",
       "items": [
         {
           "event": "Gale Warning",
           "status": "\ud83d\udd34",
-          "starts": "2026-12-23T22:10:00-05:00",
+          "starts": "2026-12-24T04:17:00-05:00",
           "ends": "2026-12-24T13:00:00-05:00"
         },
         {
@@ -29,12 +29,24 @@
           "status": "\ud83d\udfe0",
           "starts": "2026-12-24T03:00:00-05:00",
           "ends": "2026-12-24T13:00:00-05:00"
+        },
+        {
+          "event": "Special Weather Statement",
+          "status": "\ud83d\udfe1",
+          "starts": "2026-12-24T04:20:00-05:00",
+          "ends": "2026-12-24T10:30:00-05:00"
+        },
+        {
+          "event": "Small Craft Advisory",
+          "status": "\ud83d\udfe1",
+          "starts": "2026-12-24T13:00:00-05:00",
+          "ends": "2026-12-25T09:00:00-05:00"
         }
       ],
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-24T04:06:21.581823-05:00"
+        "updated": "2026-12-24T04:36:47.993875-05:00"
       }
     },
     "storms": {
@@ -51,15 +63,15 @@
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udd34",
-      "detail": "9 kt, gusts 20",
-      "speed_kt": 9,
-      "gust_kt": 20,
-      "direction_deg": 179.0,
+      "status": "\ud83d\udfe1",
+      "detail": "6 kt, gusts 13",
+      "speed_kt": 6,
+      "gust_kt": 13,
+      "direction_deg": 169.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-24T04:06:21.852938-05:00"
+        "updated": "2026-12-24T04:36:48.376797-05:00"
       }
     },
     "waves": {
@@ -70,7 +82,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-24T04:06:22.196601-05:00"
+        "updated": "2026-12-24T04:36:49.056347-05:00"
       }
     },
     "air_temp": {
@@ -92,7 +104,7 @@
       "source": {
         "provider": "NOAA NDBC",
         "location": "BLTM2",
-        "updated": "2026-12-24T03:30:00-05:00"
+        "updated": "2026-12-24T03:54:00-05:00"
       }
     },
     "bacteria": {
@@ -765,5 +777,5 @@
     }
   },
   "club_notes": [],
-  "note": "3 active alerts.\nStrong winds."
+  "note": "5 active alerts."
 }
