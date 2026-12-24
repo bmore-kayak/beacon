@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-23T18:38:22-05:00",
+  "updated": "2026-12-23T19:06:37-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -34,7 +34,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-23T18:38:20.718823-05:00"
+        "updated": "2026-12-23T19:06:33.261550-05:00"
       }
     },
     "storms": {
@@ -45,32 +45,32 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-23T18:00:00-05:00"
+        "updated": "2026-12-23T19:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udfe0",
-      "detail": "12 kt, gusts 16",
-      "speed_kt": 12,
-      "gust_kt": 16,
-      "direction_deg": 143.0,
+      "status": "\ud83d\udfe1",
+      "detail": "10 kt, gusts 13",
+      "speed_kt": 10,
+      "gust_kt": 13,
+      "direction_deg": 146.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-23T18:38:20.799610-05:00"
+        "updated": "2026-12-23T19:06:33.342908-05:00"
       }
     },
     "waves": {
       "icon": "\ud83c\udf0a",
       "label": "Waves",
       "status": "\ud83d\udfe2",
-      "detail": "&nbsp",
+      "detail": "2 to 3 ft",
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-23T18:38:21.165233-05:00"
+        "updated": "2026-12-23T19:06:33.383468-05:00"
       }
     },
     "air_temp": {
@@ -81,7 +81,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-23T18:00:00-05:00"
+        "updated": "2026-12-23T19:00:00-05:00"
       }
     },
     "water_temp": {
@@ -765,5 +765,5 @@
     }
   },
   "club_notes": [],
-  "note": "3 active alerts.\nElevated winds."
+  "note": "3 active alerts."
 }
