@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-24T04:36:51-05:00",
+  "updated": "2026-12-24T05:05:10-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -46,7 +46,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-24T04:36:47.993875-05:00"
+        "updated": "2026-12-24T05:05:07.778666-05:00"
       }
     },
     "storms": {
@@ -57,21 +57,21 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-24T04:00:00-05:00"
+        "updated": "2026-12-24T05:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udfe1",
-      "detail": "6 kt, gusts 13",
-      "speed_kt": 6,
-      "gust_kt": 13,
+      "status": "\ud83d\udfe2",
+      "detail": "5 kt, gusts 8",
+      "speed_kt": 5,
+      "gust_kt": 8,
       "direction_deg": 169.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-24T04:36:48.376797-05:00"
+        "updated": "2026-12-24T05:05:08.003625-05:00"
       }
     },
     "waves": {
@@ -82,18 +82,18 @@
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-24T04:36:49.056347-05:00"
+        "updated": "2026-12-24T05:05:08.316165-05:00"
       }
     },
     "air_temp": {
       "icon": "\ud83c\udf21",
       "label": "Air Temp",
       "status": "\ud83d\udfe2",
-      "detail": "59\u00b0F",
+      "detail": "60\u00b0F",
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-24T04:00:00-05:00"
+        "updated": "2026-12-24T05:00:00-05:00"
       }
     },
     "water_temp": {
@@ -104,7 +104,7 @@
       "source": {
         "provider": "NOAA NDBC",
         "location": "BLTM2",
-        "updated": "2026-12-24T03:54:00-05:00"
+        "updated": "2026-12-24T04:30:00-05:00"
       }
     },
     "bacteria": {
