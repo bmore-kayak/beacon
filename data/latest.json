@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-25T04:36:31-05:00",
+  "updated": "2026-12-25T05:05:16-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -22,7 +22,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-25T04:36:28.718118-05:00"
+        "updated": "2026-12-25T05:05:13.723497-05:00"
       }
     },
     "storms": {
@@ -33,21 +33,21 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-25T04:00:00-05:00"
+        "updated": "2026-12-25T05:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udfe0",
-      "detail": "8 kt, gusts 17",
-      "speed_kt": 8,
-      "gust_kt": 17,
-      "direction_deg": 317.0,
+      "status": "\ud83d\udd34",
+      "detail": "10 kt, gusts 20",
+      "speed_kt": 10,
+      "gust_kt": 20,
+      "direction_deg": 310.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-25T04:36:28.997404-05:00"
+        "updated": "2026-12-25T05:05:14.006920-05:00"
       }
     },
     "waves": {
@@ -58,18 +58,18 @@
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-25T04:36:29.393355-05:00"
+        "updated": "2026-12-25T05:05:14.393169-05:00"
       }
     },
     "air_temp": {
       "icon": "\ud83c\udf21",
       "label": "Air Temp",
       "status": "\ud83d\udfe2",
-      "detail": "37\u00b0F",
+      "detail": "35\u00b0F",
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-25T04:00:00-05:00"
+        "updated": "2026-12-25T05:00:00-05:00"
       }
     },
     "water_temp": {
@@ -80,7 +80,7 @@
       "source": {
         "provider": "NOAA NDBC",
         "location": "BLTM2",
-        "updated": "2026-12-25T03:30:00-05:00"
+        "updated": "2026-12-25T04:00:00-05:00"
       }
     },
     "bacteria": {
@@ -753,5 +753,5 @@
     }
   },
   "club_notes": [],
-  "note": "Small Craft Advisory until 9 PM.\nElevated winds."
+  "note": "Small Craft Advisory until 9 PM.\nStrong winds."
 }
