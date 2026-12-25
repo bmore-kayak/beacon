@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-25T13:35:11-05:00",
+  "updated": "2026-12-25T14:06:58-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -15,8 +15,8 @@
         {
           "event": "Small Craft Advisory",
           "status": "\ud83d\udd34",
-          "starts": "2026-12-25T06:40:00-05:00",
-          "ends": "2026-12-25T21:00:00-05:00"
+          "starts": "2026-12-25T13:35:00-05:00",
+          "ends": "2026-12-26T00:00:00-05:00"
         },
         {
           "event": "Marine Weather Statement",
@@ -28,7 +28,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-25T13:35:07.932725-05:00"
+        "updated": "2026-12-25T14:06:55.675951-05:00"
       }
     },
     "storms": {
@@ -39,21 +39,21 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-25T13:00:00-05:00"
+        "updated": "2026-12-25T14:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udd34",
-      "detail": "15 kt, gusts 21",
-      "speed_kt": 15,
-      "gust_kt": 21,
-      "direction_deg": 298.0,
+      "detail": "11 kt, gusts 18",
+      "speed_kt": 11,
+      "gust_kt": 18,
+      "direction_deg": 299.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-25T13:35:08.292432-05:00"
+        "updated": "2026-12-25T14:06:55.969022-05:00"
       }
     },
     "waves": {
@@ -64,7 +64,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-25T13:35:08.909793-05:00"
+        "updated": "2026-12-25T14:06:56.341030-05:00"
       }
     },
     "air_temp": {
@@ -75,7 +75,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-25T13:00:00-05:00"
+        "updated": "2026-12-25T14:00:00-05:00"
       }
     },
     "water_temp": {
@@ -86,7 +86,7 @@
       "source": {
         "provider": "NOAA NDBC",
         "location": "BLTM2",
-        "updated": "2026-12-25T12:30:00-05:00"
+        "updated": "2026-12-25T13:00:00-05:00"
       }
     },
     "bacteria": {
@@ -759,5 +759,5 @@
     }
   },
   "club_notes": [],
-  "note": "Small Craft Advisory until 9 PM.\nMarine Weather Statement until 4 PM.\nStrong winds."
+  "note": "Small Craft Advisory until 12 AM.\nMarine Weather Statement until 4 PM.\nStrong winds."
 }
