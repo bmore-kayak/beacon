@@ -1,10 +1,10 @@
 {
   "location": "Baltimore Harbor",
   "overall": {
-    "status": "\ud83d\udfe1",
-    "label": "Heads up"
+    "status": "\ud83d\udfe2",
+    "label": "Looks good"
   },
-  "updated": "2026-12-26T13:05:33-05:00",
+  "updated": "2026-12-26T13:38:54-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -15,7 +15,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-26T13:05:28.481455-05:00"
+        "updated": "2026-12-26T13:38:51.970778-05:00"
       }
     },
     "storms": {
@@ -32,33 +32,33 @@
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udfe1",
-      "detail": "6 kt, gusts 11",
-      "speed_kt": 6,
-      "gust_kt": 11,
-      "direction_deg": 242.0,
+      "status": "\ud83d\udfe2",
+      "detail": "4 kt, gusts 8",
+      "speed_kt": 4,
+      "gust_kt": 8,
+      "direction_deg": 215.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-26T13:05:28.775007-05:00"
+        "updated": "2026-12-26T13:38:52.283520-05:00"
       }
     },
     "waves": {
       "icon": "\ud83c\udf0a",
       "label": "Waves",
       "status": "\ud83d\udfe2",
-      "detail": "1 ft or less",
+      "detail": "1 ft",
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-26T13:05:29.092971-05:00"
+        "updated": "2026-12-26T13:38:52.658398-05:00"
       }
     },
     "air_temp": {
       "icon": "\ud83c\udf21",
       "label": "Air Temp",
       "status": "\ud83d\udfe2",
-      "detail": "46\u00b0F",
+      "detail": "47\u00b0F",
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
@@ -73,7 +73,7 @@
       "source": {
         "provider": "NOAA NDBC",
         "location": "BLTM2",
-        "updated": "2026-12-26T12:00:00-05:00"
+        "updated": "2026-12-26T12:30:00-05:00"
       }
     },
     "bacteria": {
