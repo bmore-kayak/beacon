@@ -1,10 +1,10 @@
 {
   "location": "Baltimore Harbor",
   "overall": {
-    "status": "\ud83d\udfe1",
-    "label": "Heads up"
+    "status": "\ud83d\udfe2",
+    "label": "Looks good"
   },
-  "updated": "2026-12-26T12:07:14-05:00",
+  "updated": "2026-12-26T12:37:46-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -15,7 +15,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-26T12:07:12.348054-05:00"
+        "updated": "2026-12-26T12:37:43.764583-05:00"
       }
     },
     "storms": {
@@ -32,15 +32,15 @@
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udfe1",
-      "detail": "6 kt, gusts 10",
-      "speed_kt": 6,
-      "gust_kt": 10,
-      "direction_deg": 227.0,
+      "status": "\ud83d\udfe2",
+      "detail": "5 kt, gusts 9",
+      "speed_kt": 5,
+      "gust_kt": 9,
+      "direction_deg": 237.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-26T12:07:12.662293-05:00"
+        "updated": "2026-12-26T12:37:43.925878-05:00"
       }
     },
     "waves": {
@@ -51,7 +51,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-26T12:07:13.054082-05:00"
+        "updated": "2026-12-26T12:37:44.189472-05:00"
       }
     },
     "air_temp": {
