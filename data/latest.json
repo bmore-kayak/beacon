@@ -4,7 +4,7 @@
     "status": "\ud83d\udfe2",
     "label": "Looks good"
   },
-  "updated": "2026-12-26T06:35:15-05:00",
+  "updated": "2026-12-26T07:09:00-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -15,7 +15,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-26T06:35:12.683117-05:00"
+        "updated": "2026-12-26T07:08:57.531488-05:00"
       }
     },
     "storms": {
@@ -26,32 +26,32 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-26T06:00:00-05:00"
+        "updated": "2026-12-26T07:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udfe2",
-      "detail": "2 kt, gusts 4",
-      "speed_kt": 2,
-      "gust_kt": 4,
-      "direction_deg": 210.0,
+      "detail": "4 kt, gusts 6",
+      "speed_kt": 4,
+      "gust_kt": 6,
+      "direction_deg": 225.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-26T06:35:12.957166-05:00"
+        "updated": "2026-12-26T07:08:57.802779-05:00"
       }
     },
     "waves": {
       "icon": "\ud83c\udf0a",
       "label": "Waves",
       "status": "\ud83d\udfe2",
-      "detail": "1 ft",
+      "detail": "1 ft or less",
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-26T06:35:13.358275-05:00"
+        "updated": "2026-12-26T07:08:58.377213-05:00"
       }
     },
     "air_temp": {
@@ -62,18 +62,18 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-26T06:00:00-05:00"
+        "updated": "2026-12-26T07:00:00-05:00"
       }
     },
     "water_temp": {
       "icon": "\ud83c\udf21",
       "label": "Water Temp",
       "status": "\ud83d\udfe2",
-      "detail": "47\u00b0F",
+      "detail": "48\u00b0F",
       "source": {
         "provider": "NOAA NDBC",
         "location": "BLTM2",
-        "updated": "2026-12-26T06:00:00-05:00"
+        "updated": "2026-12-26T06:30:00-05:00"
       }
     },
     "bacteria": {
