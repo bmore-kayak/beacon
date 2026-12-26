@@ -1,28 +1,21 @@
 {
   "location": "Baltimore Harbor",
   "overall": {
-    "status": "\ud83d\udd34",
-    "label": "Stay off water"
+    "status": "\ud83d\udfe2",
+    "label": "Looks good"
   },
-  "updated": "2026-12-25T21:06:55-05:00",
+  "updated": "2026-12-25T21:36:47-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
       "label": "Alerts",
-      "status": "\ud83d\udd34",
-      "detail": "Small Craft Advisory",
-      "items": [
-        {
-          "event": "Small Craft Advisory",
-          "status": "\ud83d\udd34",
-          "starts": "2026-12-25T13:35:00-05:00",
-          "ends": "2026-12-26T00:00:00-05:00"
-        }
-      ],
+      "status": "\ud83d\udfe2",
+      "detail": "None",
+      "items": [],
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-25T21:06:52.423546-05:00"
+        "updated": "2026-12-25T21:36:42.888182-05:00"
       }
     },
     "storms": {
@@ -40,14 +33,14 @@
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udfe2",
-      "detail": "3 kt, gusts 7",
-      "speed_kt": 3,
+      "detail": "4 kt, gusts 7",
+      "speed_kt": 4,
       "gust_kt": 7,
-      "direction_deg": 247.0,
+      "direction_deg": 251.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-25T21:06:52.747364-05:00"
+        "updated": "2026-12-25T21:36:42.934672-05:00"
       }
     },
     "waves": {
@@ -58,7 +51,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-25T21:06:53.084902-05:00"
+        "updated": "2026-12-25T21:36:43.185408-05:00"
       }
     },
     "air_temp": {
@@ -80,7 +73,7 @@
       "source": {
         "provider": "NOAA NDBC",
         "location": "BLTM2",
-        "updated": "2026-12-25T20:30:00-05:00"
+        "updated": "2026-12-25T20:54:00-05:00"
       }
     },
     "bacteria": {
@@ -753,5 +746,5 @@
     }
   },
   "club_notes": [],
-  "note": "Small Craft Advisory until 12 AM."
+  "note": ""
 }
