@@ -4,7 +4,7 @@
     "status": "\ud83d\udfe2",
     "label": "Looks good"
   },
-  "updated": "2026-12-27T09:37:16-05:00",
+  "updated": "2026-12-27T10:09:03-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -15,7 +15,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-27T09:37:14.487693-05:00"
+        "updated": "2026-12-27T10:08:58.907059-05:00"
       }
     },
     "storms": {
@@ -26,7 +26,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-27T09:00:00-05:00"
+        "updated": "2026-12-27T10:00:00-05:00"
       }
     },
     "wind": {
@@ -36,11 +36,11 @@
       "detail": "4 kt, gusts 5",
       "speed_kt": 4,
       "gust_kt": 5,
-      "direction_deg": 72.0,
+      "direction_deg": 43.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-27T09:37:14.742726-05:00"
+        "updated": "2026-12-27T10:08:59.273824-05:00"
       }
     },
     "waves": {
@@ -51,18 +51,18 @@
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-27T09:37:15.231579-05:00"
+        "updated": "2026-12-27T10:08:59.623828-05:00"
       }
     },
     "air_temp": {
       "icon": "\ud83c\udf21",
       "label": "Air Temp",
       "status": "\ud83d\udfe2",
-      "detail": "37\u00b0F",
+      "detail": "39\u00b0F",
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-27T09:00:00-05:00"
+        "updated": "2026-12-27T10:00:00-05:00"
       }
     },
     "water_temp": {
@@ -73,7 +73,7 @@
       "source": {
         "provider": "NOAA NDBC",
         "location": "BLTM2",
-        "updated": "2026-12-27T08:54:00-05:00"
+        "updated": "2026-12-27T09:30:00-05:00"
       }
     },
     "bacteria": {
