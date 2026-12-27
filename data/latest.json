@@ -4,7 +4,7 @@
     "status": "\ud83d\udfe2",
     "label": "Looks good"
   },
-  "updated": "2026-12-27T04:36:44-05:00",
+  "updated": "2026-12-27T05:08:58-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -15,7 +15,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-27T04:36:39.324106-05:00"
+        "updated": "2026-12-27T05:08:56.149928-05:00"
       }
     },
     "storms": {
@@ -26,21 +26,21 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-27T04:00:00-05:00"
+        "updated": "2026-12-27T05:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udfe2",
-      "detail": "3 kt, gusts 3",
-      "speed_kt": 3,
-      "gust_kt": 3,
-      "direction_deg": 251.0,
+      "detail": "0 kt, gusts 1",
+      "speed_kt": 0,
+      "gust_kt": 1,
+      "direction_deg": 354.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-27T04:36:39.622572-05:00"
+        "updated": "2026-12-27T05:08:56.439917-05:00"
       }
     },
     "waves": {
@@ -51,7 +51,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-27T04:36:39.973479-05:00"
+        "updated": "2026-12-27T05:08:57.028993-05:00"
       }
     },
     "air_temp": {
@@ -62,7 +62,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-27T04:00:00-05:00"
+        "updated": "2026-12-27T05:00:00-05:00"
       }
     },
     "water_temp": {
@@ -73,7 +73,7 @@
       "source": {
         "provider": "NOAA NDBC",
         "location": "BLTM2",
-        "updated": "2026-12-27T03:30:00-05:00"
+        "updated": "2026-12-27T04:00:00-05:00"
       }
     },
     "bacteria": {
