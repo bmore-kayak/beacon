@@ -4,7 +4,7 @@
     "status": "\ud83d\udfe2",
     "label": "Looks good"
   },
-  "updated": "2026-12-27T00:08:58-05:00",
+  "updated": "2026-12-27T00:39:27-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -15,7 +15,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-27T00:08:55.948933-05:00"
+        "updated": "2026-12-27T00:39:17.487280-05:00"
       }
     },
     "storms": {
@@ -33,14 +33,14 @@
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udfe2",
-      "detail": "3 kt, gusts 3",
-      "speed_kt": 3,
-      "gust_kt": 3,
-      "direction_deg": 249.0,
+      "detail": "1 kt, gusts 2",
+      "speed_kt": 1,
+      "gust_kt": 2,
+      "direction_deg": 268.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-27T00:08:56.255176-05:00"
+        "updated": "2026-12-27T00:39:17.815875-05:00"
       }
     },
     "waves": {
@@ -51,7 +51,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-27T00:08:56.602801-05:00"
+        "updated": "2026-12-27T00:39:18.145381-05:00"
       }
     },
     "air_temp": {
@@ -73,7 +73,7 @@
       "source": {
         "provider": "NOAA NDBC",
         "location": "BLTM2",
-        "updated": "2026-12-26T23:00:00-05:00"
+        "updated": "2026-12-27T00:00:00-05:00"
       }
     },
     "bacteria": {
