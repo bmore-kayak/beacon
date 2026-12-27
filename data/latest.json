@@ -1,10 +1,10 @@
 {
   "location": "Baltimore Harbor",
   "overall": {
-    "status": "\ud83d\udfe2",
-    "label": "Looks good"
+    "status": "\ud83d\udfe1",
+    "label": "Heads up"
   },
-  "updated": "2026-12-27T17:38:55-05:00",
+  "updated": "2026-12-27T18:07:00-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -15,7 +15,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-27T17:38:53.225941-05:00"
+        "updated": "2026-12-27T18:06:54.891628-05:00"
       }
     },
     "storms": {
@@ -26,21 +26,21 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2026-12-27T17:00:00-05:00"
+        "updated": "2026-12-27T18:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udfe2",
-      "detail": "6 kt, gusts 7",
-      "speed_kt": 6,
-      "gust_kt": 7,
-      "direction_deg": 59.0,
+      "status": "\ud83d\udfe1",
+      "detail": "9 kt, gusts 12",
+      "speed_kt": 9,
+      "gust_kt": 12,
+      "direction_deg": 68.0,
       "source": {
         "provider": "NOAA CO-OPS",
         "location": "Baltimore",
-        "updated": "2026-12-27T17:38:53.404614-05:00"
+        "updated": "2026-12-27T18:06:55.147681-05:00"
       }
     },
     "waves": {
@@ -51,18 +51,18 @@
       "source": {
         "provider": "National Weather Service",
         "location": "ANZ538",
-        "updated": "2026-12-27T17:38:53.804436-05:00"
+        "updated": "2026-12-27T18:06:55.494943-05:00"
       }
     },
     "air_temp": {
       "icon": "\ud83c\udf21",
       "label": "Air Temp",
       "status": "\ud83d\udfe2",
-      "detail": "42\u00b0F",
+      "detail": "41\u00b0F",
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-27T17:00:00-05:00"
+        "updated": "2026-12-27T18:00:00-05:00"
       }
     },
     "water_temp": {
@@ -73,7 +73,7 @@
       "source": {
         "provider": "NOAA NDBC",
         "location": "BLTM2",
-        "updated": "2026-12-27T16:30:00-05:00"
+        "updated": "2026-12-27T17:00:00-05:00"
       }
     },
     "bacteria": {
