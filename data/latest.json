@@ -4,43 +4,18 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-28T11:09:10-05:00",
+  "updated": "2026-12-28T11:36:35-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
       "label": "Alerts",
-      "status": "\ud83d\udd34",
-      "detail": "4 active alerts",
-      "items": [
-        {
-          "event": "Storm Warning",
-          "status": "\ud83d\udd34",
-          "starts": "2026-12-28T10:23:00-05:00",
-          "ends": "2026-12-28T19:00:00-05:00"
-        },
-        {
-          "event": "Wind Advisory",
-          "status": "\ud83d\udfe0",
-          "starts": "2026-12-28T09:45:00-05:00",
-          "ends": "2026-12-28T18:00:00-05:00"
-        },
-        {
-          "event": "Flood Watch",
-          "status": "\ud83d\udfe0",
-          "starts": "2026-12-28T09:18:00-05:00",
-          "ends": "2026-12-28T19:00:00-05:00"
-        },
-        {
-          "event": "Low Water Advisory",
-          "status": "\ud83d\udfe0",
-          "starts": "2026-12-28T10:23:00-05:00",
-          "ends": "2026-12-29T10:00:00-05:00"
-        }
-      ],
+      "status": "\ud83d\udfe2",
+      "detail": "None",
+      "items": [],
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-28T11:09:08.998006-05:00"
+        "updated": "2026-12-28T11:36:30.492976-05:00"
       }
     },
     "storms": {
@@ -58,26 +33,26 @@
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udd34",
-      "detail": "22 kt, gusts 29",
-      "speed_kt": 22,
-      "gust_kt": 29,
-      "direction_deg": 356.3,
+      "detail": "18 kt, gusts 23",
+      "speed_kt": 18,
+      "gust_kt": 23,
+      "direction_deg": 357.3,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-28T11:09:08.998113-05:00"
+        "updated": "2026-12-28T11:36:30.493030-05:00"
       }
     },
     "waves": {
       "icon": "\ud83c\udf0a",
       "label": "Waves",
       "status": "\ud83d\udfe1",
-      "detail": "1.4 ft",
-      "height_ft": 1.4,
+      "detail": "1.0 ft",
+      "height_ft": 1.0,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-28T11:09:08.998129-05:00"
+        "updated": "2026-12-28T11:36:30.493045-05:00"
       }
     },
     "air_temp": {
@@ -88,7 +63,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-28T11:09:08.998145-05:00"
+        "updated": "2026-12-28T11:36:30.493062-05:00"
       }
     },
     "water_temp": {
@@ -99,7 +74,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-28T11:09:08.998150-05:00"
+        "updated": "2026-12-28T11:36:30.493066-05:00"
       }
     },
     "bacteria": {
@@ -772,5 +747,5 @@
     }
   },
   "club_notes": [],
-  "note": "4 active alerts.\nStrong winds."
+  "note": "Strong winds."
 }
