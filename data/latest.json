@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-28T22:09:04-05:00",
+  "updated": "2026-12-28T22:38:56-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -28,7 +28,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-28T22:08:56.565935-05:00"
+        "updated": "2026-12-28T22:38:55.081603-05:00"
       }
     },
     "storms": {
@@ -46,26 +46,26 @@
       "icon": "\ud83c\udf2c",
       "label": "Wind",
       "status": "\ud83d\udd34",
-      "detail": "27 kt, gusts 34",
-      "speed_kt": 27,
-      "gust_kt": 34,
-      "direction_deg": 302.7,
+      "detail": "24 kt, gusts 29",
+      "speed_kt": 24,
+      "gust_kt": 29,
+      "direction_deg": 301.0,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-28T22:08:56.566007-05:00"
+        "updated": "2026-12-28T22:38:55.081673-05:00"
       }
     },
     "waves": {
       "icon": "\ud83c\udf0a",
       "label": "Waves",
-      "status": "\ud83d\udfe0",
-      "detail": "1.5 ft",
-      "height_ft": 1.5,
+      "status": "\ud83d\udd34",
+      "detail": "2.5 ft",
+      "height_ft": 2.5,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-28T22:08:56.566021-05:00"
+        "updated": "2026-12-28T22:38:55.081685-05:00"
       }
     },
     "air_temp": {
@@ -76,7 +76,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-28T22:08:56.566035-05:00"
+        "updated": "2026-12-28T22:38:55.081699-05:00"
       }
     },
     "water_temp": {
@@ -87,7 +87,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-28T22:08:56.566040-05:00"
+        "updated": "2026-12-28T22:38:55.081703-05:00"
       }
     },
     "bacteria": {
@@ -760,5 +760,5 @@
     }
   },
   "club_notes": [],
-  "note": "Gale Warning until 1 AM.\nLow Water Advisory until 10 AM.\nStrong winds.\nChoppy water."
+  "note": "Gale Warning until 1 AM.\nLow Water Advisory until 10 AM.\nStrong winds.\nRough harbor."
 }
