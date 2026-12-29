@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-29T05:06:51-05:00",
+  "updated": "2026-12-29T05:39:21-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -28,7 +28,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-29T05:06:47.014513-05:00"
+        "updated": "2026-12-29T05:39:19.819492-05:00"
       }
     },
     "storms": {
@@ -45,15 +45,15 @@
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udd34",
-      "detail": "14 kt, gusts 18",
-      "speed_kt": 14,
-      "gust_kt": 18,
-      "direction_deg": 279.5,
+      "status": "\ud83d\udfe0",
+      "detail": "12 kt, gusts 16",
+      "speed_kt": 12,
+      "gust_kt": 16,
+      "direction_deg": 288.0,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-29T05:06:47.014595-05:00"
+        "updated": "2026-12-29T05:39:19.819589-05:00"
       }
     },
     "waves": {
@@ -65,7 +65,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-29T05:06:47.014609-05:00"
+        "updated": "2026-12-29T05:39:19.819603-05:00"
       }
     },
     "air_temp": {
@@ -76,7 +76,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-29T05:06:47.014624-05:00"
+        "updated": "2026-12-29T05:39:19.819623-05:00"
       }
     },
     "water_temp": {
@@ -87,7 +87,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-29T05:06:47.014628-05:00"
+        "updated": "2026-12-29T05:39:19.819628-05:00"
       }
     },
     "bacteria": {
@@ -760,5 +760,5 @@
     }
   },
   "club_notes": [],
-  "note": "Small Craft Advisory until 10 AM.\nLow Water Advisory until 10 AM.\nStrong winds."
+  "note": "Small Craft Advisory until 10 AM.\nLow Water Advisory until 10 AM.\nElevated winds."
 }
