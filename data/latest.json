@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2026-12-30T06:09:12-05:00",
+  "updated": "2026-12-30T06:35:36-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -22,7 +22,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2026-12-30T06:09:10.036934-05:00"
+        "updated": "2026-12-30T06:35:34.206305-05:00"
       }
     },
     "storms": {
@@ -39,15 +39,15 @@
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udd34",
-      "detail": "15 kt, gusts 19",
+      "status": "\ud83d\udfe0",
+      "detail": "15 kt, gusts 17",
       "speed_kt": 15,
-      "gust_kt": 19,
-      "direction_deg": 299.4,
+      "gust_kt": 17,
+      "direction_deg": 294.7,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-30T06:09:10.036990-05:00"
+        "updated": "2026-12-30T06:35:34.206369-05:00"
       }
     },
     "waves": {
@@ -59,7 +59,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-30T06:09:10.037004-05:00"
+        "updated": "2026-12-30T06:35:34.206384-05:00"
       }
     },
     "air_temp": {
@@ -70,7 +70,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-30T06:09:10.037018-05:00"
+        "updated": "2026-12-30T06:35:34.206396-05:00"
       }
     },
     "water_temp": {
@@ -81,7 +81,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2026-12-30T06:09:10.037023-05:00"
+        "updated": "2026-12-30T06:35:34.206400-05:00"
       }
     },
     "bacteria": {
@@ -754,5 +754,5 @@
     }
   },
   "club_notes": [],
-  "note": "Small Craft Advisory until 6 PM.\nStrong winds."
+  "note": "Small Craft Advisory until 6 PM.\nElevated winds."
 }
