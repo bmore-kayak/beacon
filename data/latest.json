@@ -4,7 +4,7 @@
     "status": "\ud83d\udd34",
     "label": "Stay off water"
   },
-  "updated": "2027-01-02T06:37:38-05:00",
+  "updated": "2027-01-02T07:10:59-05:00",
   "conditions": {
     "advisories": {
       "icon": "\ud83d\udea8",
@@ -22,7 +22,7 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Harbor",
-        "updated": "2027-01-02T06:37:37.186584-05:00"
+        "updated": "2027-01-02T07:10:57.633638-05:00"
       }
     },
     "storms": {
@@ -33,21 +33,21 @@
       "source": {
         "provider": "National Weather Service",
         "location": "Baltimore Inner Harbor",
-        "updated": "2027-01-02T06:00:00-05:00"
+        "updated": "2027-01-02T07:00:00-05:00"
       }
     },
     "wind": {
       "icon": "\ud83c\udf2c",
       "label": "Wind",
-      "status": "\ud83d\udfe0",
-      "detail": "13 kt, gusts 17",
-      "speed_kt": 13,
-      "gust_kt": 17,
-      "direction_deg": 327.7,
+      "status": "\ud83d\udd34",
+      "detail": "17 kt, gusts 20",
+      "speed_kt": 17,
+      "gust_kt": 20,
+      "direction_deg": 335.6,
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2027-01-02T06:37:37.186644-05:00"
+        "updated": "2027-01-02T07:10:57.633710-05:00"
       }
     },
     "waves": {
@@ -59,18 +59,18 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2027-01-02T06:37:37.186658-05:00"
+        "updated": "2027-01-02T07:10:57.633725-05:00"
       }
     },
     "air_temp": {
       "icon": "\ud83c\udf21",
       "label": "Air Temp",
       "status": "\ud83d\udfe2",
-      "detail": "41\u00b0F",
+      "detail": "40\u00b0F",
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2027-01-02T06:37:37.186671-05:00"
+        "updated": "2027-01-02T07:10:57.633742-05:00"
       }
     },
     "water_temp": {
@@ -81,7 +81,7 @@
       "source": {
         "provider": "NOAA CBIBS",
         "location": "Baltimore Harbor Buoy",
-        "updated": "2027-01-02T06:37:37.186676-05:00"
+        "updated": "2027-01-02T07:10:57.633748-05:00"
       }
     },
     "bacteria": {
@@ -754,5 +754,5 @@
     }
   },
   "club_notes": [],
-  "note": "Small Craft Advisory until 10 AM.\nElevated winds."
+  "note": "Small Craft Advisory until 10 AM.\nStrong winds."
 }
